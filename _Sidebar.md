@@ -2,6 +2,6 @@
 * [[Installation]]
 * Example usage
     * [[PCA]]
-    * [[CCA]]
+    * [[SCCA]]
 * Calling flashpca from R
 * Advanced options
