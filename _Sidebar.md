@@ -4,4 +4,5 @@
     * [[PCA]]
     * [[SCCA]]
 * Calling flashpca from R
+    * [[flashpcaR]]
 * Advanced options
