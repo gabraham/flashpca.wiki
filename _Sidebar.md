@@ -1,4 +1,4 @@
-* [[Home]](Home.md)
+* [[Home]]
 * Installation
 * Example usage
 * Calling flashpca from R
